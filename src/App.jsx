@@ -27,7 +27,7 @@ export default function App() {
     document.documentElement.dataset.theme = theme
     document.querySelector('meta[name="theme-color"]')?.setAttribute(
       'content',
-      theme === 'dark' ? '#0b0f19' : '#f8fafc',
+      theme === 'dark' ? '#090d18' : '#f8fafc',
     )
     window.localStorage.setItem('portfolio-theme', theme)
   }, [theme])

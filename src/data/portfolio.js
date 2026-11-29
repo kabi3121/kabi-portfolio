@@ -1,5 +1,5 @@
 export const portfolio = {
-  name: 'Kabilesh R',
+  name: 'Kabilesh.R',
   initials: 'KR',
   title: 'Aspiring Database Developer | B.E. CSE Student',
   location: 'Tharamangalam, Salem, Tamil Nadu, India',

@@ -31,7 +31,9 @@ export default function Hero() {
           </div>
 
           <p className="hero-greeting">Hello, I'm</p>
-          <h1 id="hero-title">{portfolio.name}<span className="title-period">.</span></h1>
+          <h1 id="hero-title">
+            Kabilesh<span className="title-period">.</span>R
+          </h1>
           <div className="hero-role" aria-live="polite">
             <span className="role-caret" aria-hidden="true" />
             {portfolio.hero.roles[roleIndex]}

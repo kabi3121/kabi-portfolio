@@ -22,7 +22,9 @@ export default function Navbar({ activeSection, theme, onThemeChange }) {
       <nav className="navbar container" aria-label="Main navigation">
         <a className="brand" href="#home" onClick={closeMenu} aria-label={`${portfolio.name}, home`}>
           <span className="brand-mark">{portfolio.initials}</span>
-          <span className="brand-name">{portfolio.name}<span>.</span></span>
+          <span className="brand-name">
+            Kabilesh<span>.</span>R
+          </span>
         </a>
 
         <div className="desktop-nav">

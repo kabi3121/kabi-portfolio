@@ -5,13 +5,13 @@
 :root {
   font-family: 'Inter', sans-serif;
   color: #e5e7eb;
-  background: #0b0f19;
+  background: #090d18;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
-  --bg: #0b0f19;
-  --surface: #111827;
-  --surface-raised: #141d2c;
+  --bg: #090d18;
+  --surface: #101625;
+  --surface-raised: #151c2b;
   --text: #e5e7eb;
   --text-soft: #a0a9ba;
   --muted: #748094;
@@ -49,7 +49,8 @@ a { color: inherit; text-decoration: none; }
 button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 ::selection { color: #06121a; background: var(--accent); }
 
-.app-shell { position: relative; overflow: hidden; min-height: 100vh; background: var(--bg); transition: background-color 220ms ease; }
+.app-shell { position: relative; overflow: hidden; min-height: 100vh; background: radial-gradient(circle at 76% 14%, rgba(34, 211, 238, .035), transparent 24%), radial-gradient(circle at 18% 68%, rgba(139, 92, 246, .025), transparent 28%), var(--bg); transition: background-color 220ms ease; }
+.app-shell::before { position: absolute; z-index: 0; inset: 76px 0 0; pointer-events: none; opacity: .32; background-image: linear-gradient(rgba(148, 163, 184, .035) 1px, transparent 1px), linear-gradient(90deg, rgba(148, 163, 184, .035) 1px, transparent 1px); background-size: 72px 72px; mask-image: linear-gradient(to bottom, transparent 2%, black 14%, black 88%, transparent); content: ''; }
 .container { width: min(1120px, calc(100% - 64px)); margin: 0 auto; }
 .ambient { position: absolute; z-index: 0; width: 440px; height: 440px; border-radius: 50%; pointer-events: none; filter: blur(115px); opacity: .09; animation: drift 15s ease-in-out infinite alternate; }
 .ambient-one { top: 160px; left: -280px; background: var(--accent); }
